@@ -83,6 +83,31 @@ a:hover{
     overflow-wrap: break-word;
 }
 
+.doublecolumns{
+    display:flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.small-column,
+.medium-column{
+    text-wrap: wrap;
+    object-fit: contain;
+    height:100%;
+    width:100%;
+}
+
+.small-column{
+    max-width:var(--smallwidth);
+}
+
+.medium-column{
+    max-width:var(--medwidth);
+}
+
+
+
+
 .main-video{
     max-width: var(--bigwidth);
 }
@@ -96,32 +121,11 @@ a:hover{
     object-fit: fill;
 }
 
-.doublecolumns{
-    display:flex;
-    flex-direction: row;
-    gap: 20px;
-    align-items: flex-start;
-}
-
-.small-column,
-.medium-column{
-    text-wrap: wrap;
-}
-
-.small-column{
-    max-width:var(--smallwidth);
-}
-
-.medium-column{
-    max-width:var(--medwidth);
-}
-
 
 .main-text{
     text-wrap:balance;
     max-width: var(--bigwidth);
 }
-
 
 .medium-text{
     text-wrap: wrap;
