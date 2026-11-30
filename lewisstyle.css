@@ -8,7 +8,7 @@
     --black-color: rgb(37, 37, 37);
     --bigwidth: 800px;
     --medwidth: 500px;
-    --smallwidth: 200px;
+    --smallwidth: 250px;
 }
 
 /* GLOBAL STYLES */
@@ -17,6 +17,7 @@ html {
     color: var(--white-color);
     background-color: var(--black-color);
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 100%
 }
 
 hr{
@@ -53,7 +54,7 @@ a:hover{
     flex-direction: column;
     /* temporary border for testing */
     border: 2px dashed var(--first-color);
-    gap: 20px;
+    gap: 25px;
 }
 
 /* post parts and stuff */
@@ -86,25 +87,55 @@ a:hover{
     max-width: var(--bigwidth);
 }
 
-.main-text{
-    text-wrap:balance;
-    max-width: var(--bigwidth);
-}
-
 .medium-video{
     max-width: var(--medwidth);
+}
+
+.small-video{
+    max-width: var(--smallwidth);
+    object-fit: fill;
 }
 
 .doublecolumns{
     display:flex;
     flex-direction: row;
     gap: 20px;
+    align-items: flex-start;
+}
+
+.small-column,
+.medium-column{
+    text-wrap: wrap;
+}
+
+.small-column{
+    max-width:var(--smallwidth);
+}
+
+.medium-column{
+    max-width:var(--medwidth);
+}
+
+
+.main-text{
+    text-wrap:balance;
+    max-width: var(--bigwidth);
+}
+
+
+.medium-text{
+    text-wrap: wrap;
+    max-width:var(--medwidth);
 }
 
 .small-text{
     text-wrap: wrap;
     max-width:var(--smallwidth);
 }
+
+
+
+
 
 
 

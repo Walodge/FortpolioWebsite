@@ -3,59 +3,80 @@
 
 <head>
     <link rel="stylesheet" href="../lewisstyle.css">
-    <title>GullModels</title>
+    <title>SeagullProps</title>
 </head>
 
 <body>
     <div class="center">
-        <div class="wide-container center">
-            <h1>Seagulls</h1>
-            <div>
-                In the second year Group Project I won the lottery and got in with a great group of fellow students.
-                My team consisted of: <a href="https://www.linkedin.com/in/christopher-hosken/">Chris</a>, <a href="https://www.linkedin.com/in/eva-desmoutier/">Eva</a>, Haopu, and Yilin. 
-                All great artists who you should also check out.<br>
-                Here is the final video from that project.
+        <h1>Seagulls Group Project</h1>
+        <video class="main-video" src="Seagulls_720p.mp4" controls ></video>
+        <div class="main-text">
+            In the second year Group Project I won the lottery and got a group with: 
+            <a href="https://www.linkedin.com/in/christopher-hosken/">Chris</a>, 
+            <a href="https://www.linkedin.com/in/eva-desmoutier/">Eva</a>, Haopu, and Yilin. 
+            All great artists who you should also check out.<br>
+        </div>
+        <div class="doublecolumns">
+            <div class="small-text">
+                <p>Our concept artists were focusing on characters so I had freedom on all the props modelling.
+                <br>For the boat I incorporated the shape of the beak into the silhouette of the hull.</p>
+                <p>Iterated this model, adding trims, seats and oars. Learned to save bevelling to last the hard way.</p>
             </div>
-            <video src="Seagulls_720p.mp4" width = "600px" controls style='padding-top:30px;margin-bottom:30px'></video>
-            <div>
-                <hr>
-                I was responsible for the modelling and texturing of the hard prop assets for this project.<br>
-                <p>Our concept artists were focusing on characters so I had full reign over these assets. 
-                For the boat I first blocked out the shape, incorporating the upside down shape of the beak into the silhouette of the hull.</p>
-                <img src="BoatShapeLanguage.png" width="600px">
-                <p>Refined this model further across multiple iterations, adding trims, seats, and lastly bevelling all the individual planks to smoothen the corners.
-                Did the UVs in Maya, making sure to align and straighten along the planks, allowing for easier wood grain textures later.</p>
-                <p>In substance painter, applied a custom wood materials, then made my own custom smart material to add thicker paint layer ontop.
-                Using a stencil to paint on a black mask between the two material to create the worn and weathered effect of peeled paint on the coreners of the boat.</p>
-                <video src="SGL_Boat_lookdev_mixed.mp4" width= "600px" controls autoplay loop style='padding-top:30px;margin-bottom:30px'></video>
-                The fishing rod and newspaper assets were much simpler, being smaller in the camera view. Still had some interesting challenges, 
-                like the coiled string in the line, or tying the knot around the hook. Mainly had fun making these assets.
-                <video src="SGL_Rod_lookdev_mixed.mp4" width= "600px" controls autoplay loop style='padding-top:30px;'></video>
-                <video src="SGL_Newspaper_lookdev_mixed.mp4" width= "600px" controls autoplay loop style='margin-bottom:30px'></video>
-            </div>
-            <div>
-                <hr>
-                In addition, I helped out with the retopology of the shark and fish assets. I personally quite enjoy the puzzle of retopology so I personally asked to do this.
-                Got the shark asset down from 20k to 2k faces, and the fish from 6k to 4k with better topology. Originally we thought there was going to be a close up shot of the fish, hence the higher poly count.
-                <img src="SharkFishRetopo.png" width="600px">
-            </div>
-            <div>
-                <hr>
-                Lastly I dipped my toe into Houdini, making a tropical island for the background. I setup a procedural system for this that generates a mound, uses height, 
-                curvature and erosion maps to texture in grass, mud and sand, and then scatter points for palm trees rocks and bushes across the surface.
-                <img src="IslandTextures.png" width="600px">
-                Originally I used Houdini's heightfield scatter for the objects, however because of the USD setup we had for the project and newly implemented solaris features, the instances were not getting their textures.
-                Switching to a different setup with the instancer node solved my problem, but hopefully this issue in Solaris has been fixed since. 
-                Using Houdini has peaked my interest in using the software for more procedural uses in the future, if I can get access to it again.
-                <img src="FinalIsland.png" width="600px" style='padding-top:30px;margin-bottom:30px'>
-            </div>
-            <div>
-                <hr>
-                Overall I learnt alot from the module. Working in a group settings, weekly meetings with shorter deadlines and turnarounds, are valuable skills. <br>
-                My first time experience at hard asset modelling too also taught me the importance of good UVs to save time texturing, and to not over detail too quickly, 
-                get the blockout right first then bevel and detail.
+            <img src="BoatShapeLanguage.png" class="medium-video">
+        </div>
+        <div class="doublecolumns">
+            <video class="medium-video" src="SGL_Boat_lookdev_mixed.mp4" controls autoplay loop></video>
+            <div class="small-text">
+                Finished Modelling and UVs in Maya. In substance painter made a peeling paint wood smart material,
+                and used a black mask to weather the corners.
+                <p>Slapped on a sign naming it the Gull Digger. Eh get it :)</p>
             </div>
         </div>
+        <div class="doublecolumns">
+            <div class="small-text">
+                Modelled this fishing rod too. Hardest bit was the spiral rope around the reel,
+                on reflection, wasted time worrying about this detail, noone can see it in final film
+                <p>Reused wood and metal materials from boat to texture this rod.</p>
+            </div>
+            <video class="medium-video" src="SGL_Rod_lookdev_mixed.mp4" controls autoplay loop></video>
+        </div>
+        <div class="doublecolumns">
+            <video class="medium-video" src="SGL_Newspaper_lookdev_mixed.mp4" controls autoplay loop></video>
+            <div class="small-text">
+                Also modelled this newspaper. Super complex model mhmmm definitely took me the longest. Definitely.
+                <p>Had alotta fun just adding seagull puns and easter eggs on the textures.
+                Even included easter eggs to other group projects :)</p>
+            </div>
+        </div>
+
+        <div class="doublecolumns">
+            <img class="medium-video" src="SharkFishRetopo.png">
+            <div class="small-text">
+                I helped out with the retopology on the fish too. I actually just like retopology, like its a lil puzzle.
+                <p>Got the shark down from 20k to 2k, and the fish from 6k to 4k but with cleaner topology for rigging</p>
+                <p>Originally we were going to do a close up on the fish, hence the higher poly count</p>
+            </div>
+        </div>
+        
+        <div class="doublecolumns">
+            <div class="small-text">
+                I dipped my toe into Houdini for the first time, making the tropical island for the background.
+                <p>Procedural terrain generation, then used the height and curvature maps in a COPs network to texture. Used scatter points node for to slap some palm trees, rocks and bushes on top.</p>
+                <p>Originally, I used heightfield scatter for the objects, but this Pipeline used USDs for our outputs and 
+                    for some reason that caused the palm trees to lose their textures. Using instancer node fixed this.</p>
+            </div>
+            <img class="medium-video" src="IslandTextures.png">
+        </div>
+        <img class="main-video" src="FinalIsland.png">
+
+        <div class="main-text">
+            Overall from this project, I learnt to work in a group with weekly meetings and shorter deadlines.
+            First time doing hard asset modelling taught me how important good UVs are, and to not to rush 
+            to the detail before the blockout is finished.
+            <p>Was lots of fun though</p>
+        </div>
+        
+        
         <a href = "../index.html" style='margin-top:30px;margin-bottom:30px'> Return to Home</a>
         
     </div>
