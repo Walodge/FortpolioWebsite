@@ -21,38 +21,36 @@ body{
 }
 
 /* Grid Pattern List */
-.grid-pattern{
+.grid-tri-pattern{
     display: grid;
-    gap: 25px;
-    grid-auto-columns: 400px;
+    gap: 2rem; /* = 32px default */
+    grid-auto-columns: 25rem; /* = 400px default */
     grid-auto-rows: minmax(1fr, auto);
-    padding:12px;
+    padding:1rem; /* 1rem = 16px on default browser settings */
 }
 
-.grid-pattern.top-text{
-    grid-template-areas:
+.grid-tri-pattern.full{grid-template-areas:
     "p1 p1 p1"
-    "p2 p2 p2"
 }
 
-.grid-pattern.left-text{
-    grid-template-areas:
+.grid-tri-pattern.tri-column{grid-template-areas:
+    "p1 p2 p3"
+}
+
+.grid-tri-pattern.left-text{grid-template-areas:
     "p1 p2 p2"
 }
 
-.grid-pattern.left-two-text{
-    grid-template-areas:
+.grid-tri-pattern.left-two-text{grid-template-areas:
     "p1 p2 p2"
     "p3 p2 p2"
 }
 
-.grid-pattern.right-text{
-    grid-template-areas:
+.grid-tri-pattern.right-text{grid-template-areas:
     "p1 p1 p2"
 }
 
-.grid-pattern.right-two-text{
-    grid-template-areas:
+.grid-tri-pattern.right-two-text{grid-template-areas:
     "p1 p1 p2"
     "p1 p1 p3"
 }
@@ -68,6 +66,7 @@ body{
 .grid-item.media {
     padding:0;
     overflow:hidden;
+    position:relative;
 }
 
 .grid-item.media img,
@@ -75,6 +74,45 @@ body{
     object-fit:cover;
     width:100%;
     height:100%;
+}
+
+/* Image Slider Stuff woooo 
+Mostly from this tutorial: https://www.youtube.com/watch?v=McPdzhLRzCg*/
+.slider{
+    display: flex;
+    aspect-ratio: 16/9;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none; /* Firefox */
+}
+
+.slider img{
+    flex: 1 0 100%; /*flex-grow: 1, flex-shrink: 0, flex-basis: 100%*/
+    scroll-snap-align:start;
+    object-fit: cover;
+}
+
+.slider-nav{
+    display: flex;
+    column-gap: 1rem;
+    position: absolute;
+    width: fit-content; 
+    bottom: 1rem; /* move up from bottom of container */
+    left: 50%; /* move start of navto center of container */
+    transform: translateX(-50%); /* move back to center of container */
+}
+
+.slider-nav a{
+    display: block;
+    width: 1rem;
+    height: 1rem;
+    background-color: var(--colorlight);
+    opacity: 0.75;
+}
+
+.slider-nav a:hover{
+    opacity: 1;
 }
 
 

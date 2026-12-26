@@ -2,68 +2,119 @@
 <html>
 
 <head>
-    <link rel="stylesheet" href="../lewisstyle.css">
-    <title>SpinoRig</title>
+    <link rel="stylesheet" href="../lewisstyle2.css">
+    <title>Spino Rig</title>
 </head>
 
+<!-- blank template for grid item -->
+<!-- <div class="grid-item" style="grid-area: p"></div> -->
+
 <body>
-    <div class="center">
-        <h1>Frontier Games Masterclass: Spinosaurus Auto Rigging</h1>
-        <video class="main-video" src="SpinoShowOffMixed.mp4" loop autoplay></video>
-        <div class="main-text">
-            In 3rd year, for the masterclass module I got to work with Frontier Games.
-            They provided this game ready spinosaurs model and I had to rig it.
-        </div>
-        <div class="doublecolumns">
-            <div class="small-text">
-                <p>This was my first full body rig I had done. 
-                Used maya's python code to create an auto rigging script 
-                sped up iterations and changes.</p>
+    <div class="column-center">
 
-                <p>The rig has controls for each part, with visibility toggles, 
-                fk ik switching and blending (except the tail).
-                A mistake I made was to not script the placement of these 
-                controls, repeatedely remaking controls manually wasted time.</p>
-            </div>
-            <video class="medium-video" src="SpinoArmFKIK.mp4" loop autoplay></video>
-        </div>
-        <div class="doublecolumns">
-            <video class="medium-video" src="SpinoLeg.mp4" loop autoplay></video>
-            <div class="small-text">
-                <p>I mainly focused on the legs and feet controls.</p>
-                <p>The Legs are a three bone setup using 3 ik chains.<br>
-                The feet have working foot roll, bank, aswell as
-                heel twist, toe twist, and toe tap, for easier and quicker posing.</p>
-                <p>To improve this further I would figure out a solution to 
-                    have FK controls for the claws mixed in with the IK controls</p>
+        <div class="grid-tri-pattern full">
+            <div class="grid-item" style="grid-area: p1">
+                <h1>Auto Rigging a Spinosaurus</h1>
             </div>
         </div>
-        <div class="doublecolumns">
-            <div class="small-text">
-                <p>Following advice from lecturers from frontier games the tail's 
-                fk controls has secondary fk controls to rotate two joints at once, 
-                halfing the number of clicks the animator needs to control the tail.</p>
-                <p>They also adviced to not bother with an IK for the tail, as unless
-                the end of the tail is being used to grab or hold onto something,
-                like a monkey would, there is not much benefit.
-                </p>
-            </div>
-            <video class="medium-video" src="SpinoTail.mp4" loop autoplay></video>
-        </div>
-        <div class="main-text">
-            I learnt alot from making this first rig. 
-            <p>To improve this I could add fk ik matching so when switching between the two
-            , the animator could choose to match the joints position first.</p>
-            <p>More dynamics to the tail and other parts, more controls around the face,
-            blendshapes, or more options for locking parts of the rig would improve this.
-            </p>
-            <p>Still pretty chuffed with this first rig, so here's another lil shimmy 
-            I animated in a bit less than an hour using this rig.</p>
-        </div>
-        <video class="main-video" src="SpinoSpinMixed.mp4" loop autoplay></video>
-        <a href = "../index.html" style='margin-top:30px;margin-bottom:30px'> Return to Home</a>
-
         
+        <div class="grid-tri-pattern full">
+            <div class="grid-item media" style="grid-area: p1">
+                <video src="SpinoShowOffMixed.mp4" loop autoplay></video>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern full">
+            <div class="grid-item" style="grid-area: p1">
+                In 3rd year, I picked Rigging Masterclass with Frontier Games
+                <p>They gave this spinosaurus model, from their game Jurassic World Evolution</p>
+                <p>I had no prior experience with rigging before this, steep learning curve</p>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern right-text">
+            <div class="grid-item media" style="grid-area:p1">
+                <div class="slider">
+                    <img id="slide1" src="SpinoJoints.jpg" alt="Joints">
+                    <img id="slide2" src="SpinoRootCtrl.jpg" alt="Root">
+                    <img id="slide3" src="SpinoLegFKCtrl.jpg" alt="Leg FK">
+                    <img id="slide4" src="SpinoLegIKCtrl.jpg" alt="Leg IK">
+                    <img id="slide5" src="SpinoFullFKCtrl.jpg" alt="Full FK">
+                    <img id="slide6" src="SpinoFullIKCtrl.jpg" alt="Full IK">
+                </div>
+                <div class="slider-nav">
+                    <a href="#slide1"></a>
+                    <a href="#slide2"></a>
+                    <a href="#slide3"></a>
+                    <a href="#slide4"></a>
+                    <a href="#slide5"></a>
+                    <a href="#slide6"></a>
+                </div>
+            </div>
+            <div class="grid-item" style="grid-area:p2">
+                Used real spinosaurus skeletons as reference for joint placement
+                <p>Placed controls: Root, circular FK, boxes for IK and arrows for FK/IK switches</p>
+                <p>I regret manually setting up ctrls, had to remake multiple times, should have scripted</p>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern left-text">
+            <div class="grid-item" style="grid-area:p1">
+                Once controls were placed, used maya's python code to rig FK and IK, 
+                with FK/IK Blending, and visibility toggles for each part
+                <p>Using code made it easy to iterate and make adjustments
+                and personally I find code easier to read and keep track of, than tangled node networks</p>
+            </div>
+            <div class="grid-item media" style="grid-area:p2">
+                <video src="SpinoArmFKIK.mp4" loop autoplay></video>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern right-text">
+            <div class="grid-item media" style="grid-area:p1">
+                <video src="SpinoLeg.mp4" loop autoplay></video>
+            </div>
+            <div class="grid-item" style="grid-area:p2">
+                Main focus was on legs and feet rigging
+                <p>Legs are three bone setup using 3 ik chains.<br>
+                The feet have working foot roll, bank, heel and toe twist, and toe tap</p>
+                <p>Improvements could make fk controls mix with ik like on the arm claws</p>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern left-text">
+            <div class="grid-item" style="grid-area:p1">
+                Following advice from lecturers from Frontier Games,
+                the tail has secondary fk controls to select two joints at once
+                <p>They also advised no IK controls, unless the character has to hold 
+                something with the tail like a monkey on a branch</p>
+            </div>
+            <div class="grid-item media" style="grid-area:p2">
+                <video src="SpinoTail.mp4" loop autoplay></video>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern full">
+            <div class="grid-item" style="grid-area: p1">
+                I learnt alot from making this first rig. 
+                <p>To improve this I could add fk ik matching so the animator could
+                choose to match the joints position first</p>
+                <p>More dynamics to the tail and other parts, more controls around the face,
+                fat or breath controls for the chest and stomach, maybe some controls for 
+                the actual sail on the back, or more options for locking parts of the rig would improve this.
+                </p>
+                <p>Still pretty chuffed with this first rig, so here's another lil shimmy 
+                I animated in less than 1 hour</p>
+            </div>
+        </div>
+
+        <div class="grid-tri-pattern full">
+            <div class="grid-item media" style="grid-area: p1">
+                <video src="SpinoSpinMixed.mp4" loop autoplay></video>
+            </div>
+        </div>
+
+        <a href = "../index.html" style='margin-top:30px;margin-bottom:30px'> Return to Home</a>
     </div>
 </body>
 
