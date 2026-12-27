@@ -33,7 +33,7 @@ body{
     "p1 p1 p1"
 }
 
-.grid-tri-pattern.tri-column{grid-template-areas:
+.grid-tri-pattern.tri{grid-template-areas:
     "p1 p2 p3"
 }
 
@@ -80,7 +80,6 @@ body{
 Mostly from this tutorial: https://www.youtube.com/watch?v=McPdzhLRzCg*/
 .slider{
     display: flex;
-    aspect-ratio: 16/9;
     overflow-x: auto;
     overflow-y: hidden;
     scroll-snap-type: x mandatory;
@@ -107,7 +106,7 @@ Mostly from this tutorial: https://www.youtube.com/watch?v=McPdzhLRzCg*/
     display: block;
     width: 1rem;
     height: 1rem;
-    background-color: var(--colorlight);
+    background-color: var(--color1);
     opacity: 0.75;
 }
 
